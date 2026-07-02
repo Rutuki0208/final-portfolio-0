@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>期末網頁2</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melty.Riot | 官方網站專題</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@800;900&family=Syne:wght@800&family=Noto+Sans+TC:wght@300;400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Melty.Riot</div>
+        <nav class="nav-links">
+            <a href="#home">首頁</a>
+            <a href="#shop">商品</a>
+            <a href="#about">關於</a>
+        </nav>
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+        <label for="menu-toggle" class="burger-menu">
+            <span></span>
+            <span></span>
+        </label>
+        <div class="mobile-sidebar">
+    <a href="#home" class="sidebar-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    </a>
+    <a href="#shop" class="sidebar-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
+    </a>
+    <a href="#about" class="sidebar-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+    </a>
+</div>
+    </header>
+
+    <section id="home" class="hero-block">
+        <div class="hero-banner">
+            <div class="hero-text-container">
+                <h1 class="hero-title">Cute but Psycho.</h1>
+                <p class="hero-subtitle">Ribbons with Spikes.</p>
+            </div>
+        </div>
+
+        <section class="slider-container">
+    <div class="slider-wrapper" id="slider">
+        <img src="AI生圖/Gemini_Generated_Image_jg127zjg127zjg12.png" class="slide" alt="暗黑肖像">
+        
+        <img src="AI生圖/Gemini_Generated_Image_edypyaedypyaedyp.png" class="slide" alt="深夜龐克">
+        <img src="AI生圖/Gemini_Generated_Image_bqitfgbqitfgbqit.png" class="slide" alt="網紗細節">
+        <img src="AI生圖/Gemini_Generated_Image_mf7sptmf7sptmf7s.png" class="slide" alt="霓虹流體">
+        <img src="AI生圖/Gemini_Generated_Image_jg127zjg127zjg12.png" class="slide" alt="暗黑肖像">
+        
+        <img src="AI生圖/Gemini_Generated_Image_edypyaedypyaedyp.png" class="slide" alt="深夜龐克">
+    </div>
+    
+    <button class="slider-arrow left" onclick="moveSlide(-1)">&#10094;</button>
+    <button class="slider-arrow right" onclick="moveSlide(1)">&#10095;</button>
+</section>
+    </section>
+
+    <section id="shop" class="shop-section">
+        <div class="product-flex-container">
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="AI生圖/Gemini_Generated_Image_f1xehdf1xehdf1xe.png" alt="煙燻粉綁帶龐克襯衫" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <p class="product-tag">「溫柔暴動」</p>
+                    <h3 class="product-name">煙燻粉綁帶龐克襯衫</h3>
+                    <p class="product-price">NT$ 2,480</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="AI生圖/Gemini_Generated_Image_kr5a25kr5a25kr5a.png" alt="大尺寸雙頭金屬拉鍊衛衣" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <p class="product-tag">「極致黑暗」</p>
+                    <h3 class="product-name">大尺寸雙頭金屬拉鍊衛衣</h3>
+                    <p class="product-price">NT$ 2,880</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="AI生圖/Gemini_Generated_Image_k771e2k771e2k771.png" alt="安全別針粉黑格紋百褶裙" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <p class="product-tag">「解構荊棘」</p>
+                    <h3 class="product-name">安全別針粉黑格紋百褶裙</h3>
+                    <p class="product-price">NT$ 2,680</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="AI生圖/Gemini_Generated_Image_k90w0uk90w0uk90w.png" alt="寬版解構扣環織帶工裝褲" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <p class="product-tag">「中性孤獨」</p>
+                    <h3 class="product-name">寬版解構扣環織帶工裝褲</h3>
+                    <p class="product-price">NT$ 2,980</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="AI生圖/Gemini_Generated_Image_7t01lm7t01lm7t01.png" alt="不對稱金屬荊棘頸圈" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <p class="product-tag">「融解之心」</p>
+                    <h3 class="product-name">不對稱金屬荊棘頸圈</h3>
+                    <p class="product-price">NT$ 1,280</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="AI生圖/Gemini_Generated_Image_2ahzap2ahzap2ahz.png" alt="厚底皮革綁帶瑪莉珍鞋" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <p class="product-tag">「病態美學」</p>
+                    <h3 class="product-name">厚底皮革綁帶瑪莉珍鞋</h3>
+                    <p class="product-price">NT$ 2,480</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-grid-container">
+            <div class="grid-slogan">
+                <h2 class="special-slogan">只為自己的黑暗<br>美麗地盛開</h2>
+            </div>
+            <div class="grid-profile-img">
+                <img src="AI生圖/Gemini_Generated_Image_qwrzldqwrzldqwrz.png" alt="頁尾圖片">
+            </div>
+            <div class="grid-description">
+                <p class="desc-highlight">來到 Melty.Riot 的武器庫</p>
+                <p class="desc-body">穿上我們的衣服，你不需要迎合這個世界的期待</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            &copy; 2026 Melty.Riot. All Rights Reserved.
+            <span class="footer-disclaimer">圖片皆由 Gemini 生成</span>
+        </div>
+    </footer>
+
+    <script>
+        const slider = document.getElementById('slider');
+let currentSlide = 1; // 從第二張（真正的第一張）開始
+const slides = document.querySelectorAll('.slide');
+
+function moveSlide(direction) {
+    currentSlide += direction;
+    slider.style.transition = "transform 0.5s ease-in-out";
+    slider.style.transform = `translateX(-${currentSlide * 16.66}%)`;
+
+    // 當輪播結束時，重置回起點（無縫切換）
+    setTimeout(() => {
+        if (currentSlide >= slides.length - 1) {
+            slider.style.transition = "none"; // 關掉動畫，隱形切換
+            currentSlide = 1;
+            slider.style.transform = `translateX(-${currentSlide * 16.66}%)`;
+        } else if (currentSlide <= 0) {
+            slider.style.transition = "none";
+            currentSlide = slides.length - 2;
+            slider.style.transform = `translateX(-${currentSlide * 16.66}%)`;
+        }
+    }, 500); // 這個時間要跟 CSS 的 transition 時間一致
+}
+
+setInterval(() => moveSlide(1), 5000);
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>

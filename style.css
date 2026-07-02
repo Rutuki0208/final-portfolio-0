@@ -1,0 +1,155 @@
+:root {
+    --bg-dark: #0a080d;
+    --surface-dark: #121016;
+    --main-pink: #e2b6c7;
+    --neon-pink: #ff79b4;
+    --metal-silver: #d1d1d6;
+    --steel-gray: #48484a;
+    --font-heading: 'Syne', sans-serif;
+    --font-body: 'Noto Sans TC', sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    background-color: var(--bg-dark);
+    background-image: radial-gradient(at 50% 0%, #1f1420 0px, transparent 50%),
+                      linear-gradient(180deg, #0a080d 0%, #110f14 100%);
+    color: #f2f2f7;
+    font-family: var(--font-body);
+    font-weight: 300;
+    overflow-x: hidden;
+}
+
+/* 導覽列與側邊欄 */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 25px 6%; background: rgba(10, 8, 13, 0.85);
+    backdrop-filter: blur(15px); position: fixed; top: 0; width: 100%; z-index: 999;
+    border-bottom: 1px solid rgba(209, 209, 214, 0.1);
+}
+
+.logo {
+    font-family: var(--font-heading); font-weight: 800; font-size: 1.8rem;
+    color: var(--main-pink); letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(226, 182, 199, 0.3), 2px 2px 0px #000;
+}
+
+.nav-links { display: flex; gap: 40px; }
+.nav-links a { color: #e5e5ea; text-decoration: none; font-size: 0.9rem; letter-spacing: 4px; text-transform: uppercase; transition: 0.3s; }
+.nav-links a:hover { color: var(--main-pink); text-shadow: 0 0 8px rgba(226, 182, 199, 0.6); }
+
+.menu-checkbox { display: none; }
+.burger-menu { display: none; flex-direction: column; gap: 8px; cursor: pointer; }
+.burger-menu span { width: 30px; height: 1px; background-color: var(--main-pink); }
+
+.mobile-sidebar {
+    position: fixed; top: 95px; right: -100px;
+    background: rgba(18, 16, 22, 0.9); border: 1px solid rgba(226, 182, 199, 0.4);
+    backdrop-filter: blur(10px); width: 65px; padding: 25px 0; border-radius: 30px;
+    display: flex; flex-direction: column; align-items: center; gap: 25px;
+    transition: right 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+.menu-checkbox:checked ~ .mobile-sidebar { right: 20px; }
+
+.sidebar-item {
+    width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;
+    border-radius: 50%; border: 1px solid var(--steel-gray);
+    color: var(--metal-silver); transition: 0.3s;
+}
+.sidebar-item:hover { border-color: var(--neon-pink); color: var(--neon-pink); transform: scale(1.1); box-shadow: 0 0 10px rgba(255, 121, 180, 0.4); }
+.sidebar-item svg { width: 20px; height: 20px; stroke: currentColor; }
+
+/* 英雄區與輪播 */
+.hero-block { margin-top: 85px; }
+.hero-banner {
+    background: linear-gradient(180deg, rgba(10, 8, 13, 0.2) 0%, #0a080d 100%), #1a151d;
+    height: 450px; display: flex; justify-content: center; align-items: center; text-align: center; border-bottom: 1px solid rgba(226, 182, 199, 0.05);
+}
+.hero-title { font-family: var(--font-heading); font-size: 4.5rem; color: #fff; line-height: 1; margin-bottom: 16px; text-shadow: 3px 3px 0px var(--neon-pink), -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 30px rgba(255, 121, 180, 0.2); }
+.hero-subtitle { font-size: 1.1rem; color: var(--main-pink); letter-spacing: 6px; text-transform: uppercase; }
+
+.slider-container { position: relative; width: 100%; height: 450px; overflow: hidden; background: #0a080d; }
+.slider-wrapper { display: flex; transition: transform 0.5s ease-in-out; width: 600%; height: 100%; }
+.slide { width: 16.66%; height: 100%; object-fit: cover; flex-shrink: 0; }
+.slider-arrow { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.5); color: white; border: none; padding: 15px; cursor: pointer; z-index: 10; }
+.left { left: 20px; } .right { right: 20px; }
+
+/* 商品頁區塊 */
+.shop-section { padding: 100px 6%; }
+.product-flex-container { display: flex; flex-wrap: wrap; gap: 40px 3%; }
+.product-card { width: 31.333%; background-color: var(--surface-dark); border: 1px solid rgba(209, 209, 214, 0.05); border-radius: 20px; overflow: hidden; transition: 0.4s; }
+.product-card:hover { transform: translateY(-8px); border-color: rgba(226, 182, 199, 0.3); box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6); }
+
+.product-img-box { width: 100%; height: 300px; overflow: hidden; background-color: #1a1a1a; display: flex; justify-content: center; align-items: center; }
+.product-img-box img { width: 100%; height: 100%; object-fit: cover; transition: 0.3s; }
+.product-img-box:hover img { transform: scale(1.05); }
+
+.product-info { padding: 25px 20px; text-align: center; border-top: 1px solid rgba(209, 209, 214, 0.05); }
+.product-tag { font-size: 0.85rem; color: var(--main-pink); letter-spacing: 3px; margin-bottom: 6px; }
+.product-name { font-size: 1.1rem; color: #fff; margin-bottom: 14px; }
+.product-price { font-family: var(--font-heading); font-weight: 700; color: #fff; position: relative; }
+.product-price::after { content: ''; display: block; width: 30px; height: 1px; background-color: var(--main-pink); margin: 6px auto 0; opacity: 0.6; }
+
+/* 關於區塊 */
+.about-section { padding: 120px 8%; background: #060508; border-top: 1px solid rgba(209, 209, 214, 0.05); }
+.about-grid-container { display: grid; grid-template-columns: repeat(2, 1fr); gap: 50px; max-width: 1100px; margin: 0 auto; align-items: center; }
+.grid-slogan { grid-column: span 2; text-align: center; padding-bottom: 40px; }
+.special-slogan { font-family: 'Zen Old Mincho', serif; font-size: 3.2rem; line-height: 2.2; letter-spacing: 14px; color: #fff; font-weight: 400; }
+.grid-profile-img { height: 320px; border-radius: 20px; overflow: hidden; border: 1px solid rgba(226, 182, 199, 0.2); }
+.grid-profile-img img { width: 100%; height: 100%; object-fit: cover; }
+.desc-highlight { font-size: 1.4rem; color: var(--main-pink); margin-bottom: 20px; }
+.desc-body { color: #a29ca6; line-height: 2; letter-spacing: 1.5px; }
+
+/* RWD 與 頁尾 */
+/* ==========================================
+   6. RWD 響應式斷點優化 (手機端 767px 以下)
+   ========================================== */
+@media (max-width: 767px) {
+    /* 隱藏桌機導航，顯示漢堡按鈕 */
+    .nav-links { display: none; }
+    .burger-menu { display: flex; }
+
+    /* 調整主視覺標題大小 */
+    .hero-title { font-size: 2.6rem; }
+
+    /* 商品頁：由三欄轉為兩欄 */
+    .product-card { width: 48%; }
+    .product-img-box { height: 220px; }
+    .img-tips span { display: none; }
+
+   /* 關鍵修正：關於區塊 */
+    .about-grid-container {
+        display: grid;
+        grid-template-columns: 1fr !important;
+        gap: 30px !important;
+    }
+
+    /* 確保標語永遠在第一位 */
+    .grid-slogan {
+        grid-column: 1 !important;
+        order: -1; 
+        padding-bottom: 0;
+    }
+
+    /* 確保圖片在第二位 */
+    .grid-profile-img {
+        order: 0;
+        height: 260px;
+    }
+
+    /* 確保文字在第三位 */
+    .grid-description {
+        order: 1;
+    }
+
+    /* 標語樣式修復 */
+    .special-slogan {
+        font-size: 1.5rem !important;
+        line-height: 1.6 !important;
+        letter-spacing: 6px !important;
+    }
+}
+
+.site-footer { background-color: #0a080d; text-align: center; padding: 35px 20px; color: var(--steel-gray); font-size: 0.75rem; border-top: 1px solid rgba(209, 209, 214, 0.03); }
+.footer-disclaimer { display: block; margin-top: 5px; opacity: 0.6; }
